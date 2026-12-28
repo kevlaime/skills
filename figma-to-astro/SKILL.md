@@ -11,7 +11,8 @@ Usá esta skill cuando el usuario te pida maquetar o actualizar una ruta/secció
 1. **Reglas del proyecto:** Leé `AGENTS.md`, `src/styles/global.css` (tokens en `@theme`) y `src/data/siteConfig.ts`.
    - **Regla de prioridad:** Si una captura de Figma contiene elementos desactualizados que contradicen `AGENTS.md` (por ejemplo, enlaces de navegación viejos o textos descartados), **siempre manda `AGENTS.md`**.
 2. **Referencias visuales:** Inspeccioná visualmente todas las capturas dentro de `docs/figma-refs/<ruta>/` (o la carpeta que indique el usuario), comparando siempre la vista **Desktop** y la vista **Mobile**.
-3. **Inventario de assets:** Listá e inspeccioná los archivos en `src/assets/images/desktop/`, `src/assets/images/mobile/` (filtrando por el prefijo indicado si aplica, ej. `Home*`, `Nosotros*`, `Productos*`) y `public/svg/` para SVGs animados.
+3. **Inventario de assets:** Listá los archivos en `src/assets/images/desktop/<seccion>/`, `src/assets/images/mobile/<seccion>/` (organizados por ruta o producto), `src/assets/images/global/` para fondos compartidos y `public/svg/` para SVGs animados.
+   - Si solo estás moviendo archivos o corrigiendo imports rotos, **no abras visualmente las imágenes**; trabajá únicamente con las rutas y nombres de archivo.
 
 ## 2. Reglas estrictas de maquetación y responsive
 - **Prohibido copiar píxeles fijos de Figma:** Nunca uses anchos rígidos de frame (`w-[1728px]`, `w-[1440px]`) ni `position: absolute` que rompan el flujo en pantallas intermedias. Trabajá siempre **Mobile-First** con Flexbox, CSS Grid y contenedores fluidos (`w-full max-w-7xl mx-auto px-4 md:px-8`).
